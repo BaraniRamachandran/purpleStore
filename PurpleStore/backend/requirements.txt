@@ -1,0 +1,13 @@
+Django>=4.2
+djangorestframework
+django-cors-headers
+whitenoise
+psycopg2-binary
+djangorestframework-simplejwt
+redis
+django-redis
+celery
+django-celery-beat
+django-celery-results
+gunicorn
+python-dotenv
